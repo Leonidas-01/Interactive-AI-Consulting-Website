@@ -738,8 +738,8 @@ export default function App() {
       {/* ══ TECH STACK MARQUEE ═══════════════════════════════════════ */}
       <div className="py-10 border-y border-border bg-card/30 overflow-hidden">
         <div className="flex animate-[marquee_30s_linear_infinite] gap-12 items-center whitespace-nowrap">
-          {["TensorFlow", "PyTorch", "OpenAI API", "Anthropic Claude", "Hugging Face", "Apache Spark", "Snowflake", "dbt", "Kubernetes", "AWS SageMaker", "Google Vertex AI", "Azure ML",
-            "TensorFlow", "PyTorch", "OpenAI API", "Anthropic Claude", "Hugging Face", "Apache Spark", "Snowflake", "dbt", "Kubernetes", "AWS SageMaker", "Google Vertex AI", "Azure ML",
+          {["TensorFlow", "PyTorch", "OpenAI API", "Hugging Face", "Apache Spark", "Snowflake", "dbt", "Kubernetes", "AWS SageMaker", "Google Vertex AI", "Azure ML",
+            "TensorFlow", "PyTorch", "OpenAI API", "Hugging Face", "Apache Spark", "Snowflake", "dbt", "Kubernetes", "AWS SageMaker", "Google Vertex AI", "Azure ML",
           ].map((name, i) => (
             <span key={i} className="text-slate-600 text-sm font-semibold tracking-wide flex-shrink-0 font-mono">{name}</span>
           ))}
